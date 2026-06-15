@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📝 Daftar Tugas</h1>
+
+        <div class="input-group">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Masukkan tugas..."
+                aria-label="Masukkan tugas"
+            >
+            <button id="addTaskBtn">Tambah</button>
+        </div>
+
+        <div class="stats">
+            <span>Total Tugas: <strong id="taskCount">0</strong></span>
+            <span>Selesai: <strong id="completedCount">0</strong></span>
+        </div>
+
+        <div class="task-actions">
+            <button id="clearCompletedBtn">Hapus Tugas Selesai</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <script src="tugas4.js"></script>
+
+</body>
+</html>
